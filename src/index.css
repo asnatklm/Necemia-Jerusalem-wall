@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Assistant', system-ui, -apple-system, sans-serif;
+  }
+  
+  h1, h2, h3, .font-serif-hebrew {
+    font-family: 'Frank Ruhl Libre', serif;
+  }
+
+  .font-latin-display {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Authentic archaeological parchment & canvas effects */
+.parchment-bg {
+  background-color: #f4ede0;
+  background-image: 
+    radial-gradient(#dfd1b8 1px, transparent 1px),
+    radial-gradient(#e7dcbe 1.5px, #f4ede0 1.5px);
+  background-size: 24px 24px, 48px 48px;
+  background-position: 0 0, 12px 12px;
+}
+
+.parchment-card {
+  background: linear-gradient(135deg, #fbf7ee 0%, #f3ebdb 100%);
+  border: 1px solid #d4c5a9;
+  box-shadow: 0 4px 12px -2px rgba(84, 62, 34, 0.12), 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.parchment-dark {
+  background: linear-gradient(145deg, #231d17 0%, #17130f 100%);
+  border: 1px solid #3d3228;
+}
+
+/* Custom scrollbars for side legend & builder list */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ede3ce;
+}
+::-webkit-scrollbar-thumb {
+  background: #bfa782;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9d825c;
+}

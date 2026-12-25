@@ -1,0 +1,6 @@
+{
+  "name": "Nehemiah's Wall - Ancient Jerusalem 445 BCE",
+  "description": "Archaeological isometric 3D reconstruction poster of Jerusalem in the Persian period (445 BCE) according to Nehemiah 3, 4, and 7 with ancient textual comparisons across MT, LXX, and Peshitta, plus Gmail workspace integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
